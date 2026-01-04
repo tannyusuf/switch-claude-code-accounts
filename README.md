@@ -207,6 +207,4 @@ If this project helped you, please consider giving it a star! ⭐
 
 Have questions or suggestions? Open an issue on GitHub!
 
----
 
-**Made with ❤️ for the developer community**
