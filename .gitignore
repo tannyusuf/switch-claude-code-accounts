@@ -1,0 +1,82 @@
+# --------------------------------------------------------
+# Claude IDE Switcher - .gitignore
+# --------------------------------------------------------
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# PowerShell
+*.ps1~
+*.swp
+*~
+
+# IDE - Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# IDE - JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# User-specific files
+user-config.ps1
+personal-settings.ps1
+my-*.ps1
+
+# Test files
+test/
+tests/
+*.test.ps1
+
+# Documentation builds
+docs/_build/
+docs/.doctrees/
+
+# Package managers
+node_modules/
+package-lock.json
+yarn.lock
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Personal notes
+TODO.md
+NOTES.md
+*.notes
