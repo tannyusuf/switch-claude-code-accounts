@@ -145,6 +145,11 @@ C:\Users\YourName\
 └── .windsurf-work-profile\     # Work Windsurf profile (optional)
 ```
 
+## 🧩 Companion Tools
+
+**[Claude Account Indicator for VS Code](https://github.com/shehrozeee/claude-account-indicator)** by [@shehrozeee](https://github.com/shehrozeee)  
+A fantastic companion extension for VS Code that adds a handy status bar indicator showing which Claude account (Personal or Work) is currently active in your window. Highly recommended if you frequently juggle multiple VS Code windows across different accounts!
+
 ## 🤝 Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
